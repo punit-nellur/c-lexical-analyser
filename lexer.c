@@ -40,7 +40,7 @@ Token getNextToken()                    //to get token and categorizing type
     {
         temp.type = UNKNOWN;
         return temp;
-    }
+    } 
     
     while(1)
     {
