@@ -1,0 +1,20 @@
+# Compiled binaries and object files
+a.out
+*.out
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Debug files
+*.dSYM/
+*.pdb
+*.ilk
+
+# Editor / OS files
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
